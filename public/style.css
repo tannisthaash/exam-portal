@@ -1,0 +1,280 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    height:100vh;
+    overflow:hidden;
+
+    background:
+    linear-gradient(
+        135deg,
+        #4facfe,
+        #00f2fe
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+/* BACKGROUND GLOW */
+
+body::before{
+    content:"";
+    position:absolute;
+
+    width:600px;
+    height:600px;
+
+    background:rgba(255,255,255,0.15);
+
+    border-radius:50%;
+
+    top:-200px;
+    right:-150px;
+
+    filter:blur(80px);
+}
+
+body::after{
+    content:"";
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    background:rgba(255,255,255,0.12);
+
+    border-radius:50%;
+
+    bottom:-180px;
+    left:-120px;
+
+    filter:blur(80px);
+}
+
+/* HERO */
+
+.hero-header{
+    position:absolute;
+    top:60px;
+    text-align:center;
+    color:white;
+    z-index:2;
+}
+
+.hero-header h1{
+    font-size:60px;
+    font-weight:bold;
+    letter-spacing:2px;
+
+    text-shadow:
+    0px 4px 20px rgba(0,0,0,0.25);
+}
+
+.hero-header p{
+    margin-top:15px;
+    font-size:20px;
+    opacity:0.9;
+}
+
+/* HOME CARD */
+
+.home-container{
+    z-index:2;
+}
+
+.glass-card{
+
+    width:420px;
+
+    padding:45px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(18px);
+
+    border:
+    1px solid rgba(255,255,255,0.25);
+
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.2);
+
+    text-align:center;
+
+    color:white;
+
+    transition:0.4s;
+}
+
+.glass-card:hover{
+    transform:translateY(-6px);
+}
+
+.glass-card h2{
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.desc{
+    font-size:16px;
+    line-height:1.7;
+    opacity:0.9;
+    margin-bottom:35px;
+}
+
+/* BUTTONS */
+
+.button-group{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.btn{
+
+    width:100%;
+    padding:14px;
+
+    border:none;
+    border-radius:12px;
+
+    font-size:17px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.register-btn{
+    background:white;
+    color:#009ffd;
+}
+
+.register-btn:hover{
+    transform:scale(1.03);
+}
+
+.login-btn{
+    background:#007cf0;
+    color:white;
+}
+
+.login-btn:hover{
+    background:#005fd1;
+    transform:scale(1.03);
+}
+
+a{
+    text-decoration:none;
+}
+
+/* FORM PAGES */
+
+.container{
+    width:400px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0px 10px 30px rgba(0,0,0,0.2);
+
+    text-align:center;
+
+    z-index:2;
+}
+
+.container h2{
+    margin-bottom:25px;
+    color:#222;
+}
+
+input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin:14px 0;
+
+    border-radius:10px;
+
+    border:1px solid #ccc;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+input:focus{
+    border-color:#00c6ff;
+
+    box-shadow:
+    0px 0px 10px rgba(0,198,255,0.4);
+}
+
+.container button{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-top:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #4facfe,
+        #00f2fe
+    );
+
+    color:white;
+
+    font-size:16px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.container button:hover{
+    transform:translateY(-2px);
+    opacity:0.9;
+}
+
+/* HEADER FOR OTHER PAGES */
+
+header{
+    position:absolute;
+    top:25px;
+    width:100%;
+    text-align:center;
+    z-index:2;
+}
+
+header h1{
+    color:white;
+    font-size:42px;
+
+    text-shadow:
+    0px 4px 10px rgba(0,0,0,0.2);
+}
